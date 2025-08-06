@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SCP Área PT-9 - Sistema Completo</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="sistema.css">
+</head>
+<body>
+    <div class="background-animation">
+        <div class="matrix-rain"></div>
+        <div class="scan-lines"></div>
+    </div>
+
+    <div class="container">
+        <!-- Login Section -->
+        <div id="login-section" class="section active">
+            <div class="login-container">
+                <div class="login-header">
+                    <h2><i class="fas fa-shield-alt"></i> ACESSO AO SISTEMA</h2>
+                    <p>SCP Área PT-9 - Internal Security Access System</p>
+                </div>
+                
+                <form id="login-form">
+                    <div class="input-group">
+                        <label for="email"><i class="fas fa-envelope"></i> Email:</label>
+                        <input type="email" id="email" required>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="password"><i class="fas fa-lock"></i> Senha:</label>
+                        <input type="password" id="password" required>
+                    </div>
+                    
+                    <div class="form-actions">
+                        <button type="submit" class="btn-primary">
+                            <i class="fas fa-sign-in-alt"></i>
+                            ACESSAR SISTEMA
+                        </button>
+                        <button type="button" class="btn-secondary" onclick="showRegister()">
+                            <i class="fas fa-user-plus"></i>
+                            SOLICITAR REGISTRO
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <!-- Dashboard Section -->
+        <div id="dashboard-section" class="section">
+            <header class="header">
+                <div class="logo">
+                    <h1>ÁREA PT-9</h1>
+                    <span class="subtitle">INTERNAL SECURITY ACCESS SYSTEM</span>
+                </div>
+                
+                <div class="status-bar">
+                    <div class="status-item">
+                        <i class="fas fa-circle status-active"></i>
+                        <span>SISTEMA ONLINE</span>
+                    </div>
+                    <div class="status-item">
+                        <i class="fas fa-clock"></i>
+                        <span id="current-time"></span>
+                    </div>
+                    <div class="status-item">
+                        <i class="fas fa-user-shield"></i>
+                        <span id="user-level">NÍVEL: --</span>
+                    </div>
+                    <div class="status-item">
+                        <button onclick="logout()" class="btn-logout">
+                            <i class="fas fa-sign-out-alt"></i>
+                            SAIR
+                        </button>
+                    </div>
+                </div>
+            </header>
+
+            <main class="main-content">
+                <nav class="dashboard-nav">
+                    <div class="nav-item active" data-section="main">
+                        <i class="fas fa-home"></i>
+                        <span>Principal</span>
+                    </div>
+                    <div class="nav-item" data-section="documents">
+                        <i class="fas fa-file-alt"></i>
+                        <span>Documentações</span>
+                    </div>
+                    <div class="nav-item" data-section="missions">
+                        <i class="fas fa-tasks"></i>
+                        <span>Missões</span>
+                    </div>
+                    <div class="nav-item" data-section="scps">
+                        <i class="fas fa-biohazard"></i>
+                        <span>Banco SCP</span>
+                    </div>
+                    <div class="nav-item" data-section="users">
+                        <i class="fas fa-users"></i>
+                        <span>Usuários</span>
+                    </div>
+                    <div class="nav-item" data-section="admin">
+                        <i class="fas fa-cog"></i>
+                        <span>Administração</span>
+                    </div>
+                </nav>
+
+                <div class="dashboard-content">
+                    <!-- Main View -->
+                    <div id="main" class="dashboard-section active">
+                        <div class="section-header">
+                            <h2><i class="fas fa-home"></i> PÁGINA PRINCIPAL</h2>
+                        </div>
+                        
+                        <div class="welcome-message">
+                            <h3>Bem-vindo ao Sistema SCP Área PT-9</h3>
+                            <p>Selecione uma opção no menu para começar.</p>
+                        </div>
+
+                        <div class="quick-stats">
+                            <div class="stat-card">
+                                <i class="fas fa-file-alt"></i>
+                                <h4>Documentações</h4>
+                                <span id="docs-count">0</span>
+                            </div>
+                            <div class="stat-card">
+                                <i class="fas fa-tasks"></i>
+                                <h4>Missões</h4>
+                                <span id="missions-count">0</span>
+                            </div>
+                            <div class="stat-card">
+                                <i class="fas fa-biohazard"></i>
+                                <h4>SCPs</h4>
+                                <span id="scps-count">0</span>
+                            </div>
+                            <div class="stat-card">
+                                <i class="fas fa-users"></i>
+                                <h4>Usuários</h4>
+                                <span id="users-count">0</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Documents Section -->
+                    <div id="documents" class="dashboard-section">
+                        <div class="section-header">
+                            <h2><i class="fas fa-file-alt"></i> DOCUMENTAÇÕES</h2>
+                        </div>
+                        
+                        <div class="documents-container">
+                            <button class="btn-primary" onclick="showCreateDoc()">
+                                <i class="fas fa-plus"></i>
+                                CRIAR DOCUMENTAÇÃO
+                            </button>
+                            
+                            <div class="documents-list" id="documents-list">
+                                <!-- Documents will be loaded here -->
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Missions Section -->
+                    <div id="missions" class="dashboard-section">
+                        <div class="section-header">
+                            <h2><i class="fas fa-tasks"></i> MISSÕES</h2>
+                        </div>
+                        
+                        <div class="missions-container">
+                            <button class="btn-primary" onclick="showCreateMission()">
+                                <i class="fas fa-plus"></i>
+                                CRIAR MISSÃO
+                            </button>
+                            
+                            <div class="missions-list" id="missions-list">
+                                <!-- Missions will be loaded here -->
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- SCPs Section -->
+                    <div id="scps" class="dashboard-section">
+                        <div class="section-header">
+                            <h2><i class="fas fa-biohazard"></i> BANCO DE DADOS SCP</h2>
+                        </div>
+                        
+                        <div class="scps-container">
+                            <button class="btn-primary" onclick="showCreateSCP()">
+                                <i class="fas fa-plus"></i>
+                                REGISTRAR SCP
+                            </button>
+                            
+                            <div class="scps-list" id="scps-list">
+                                <!-- SCPs will be loaded here -->
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Users Section -->
+                    <div id="users" class="dashboard-section">
+                        <div class="section-header">
+                            <h2><i class="fas fa-users"></i> GERENCIAR USUÁRIOS</h2>
+                        </div>
+                        
+                        <div class="users-container">
+                            <div class="users-tabs">
+                                <div class="tab active" data-tab="approved">Usuários Aprovados</div>
+                                <div class="tab" data-tab="pending">Pendentes de Aprovação</div>
+                            </div>
+                            
+                            <div class="tab-content active" id="approved-users">
+                                <!-- Approved users will be loaded here -->
+                            </div>
+                            
+                            <div class="tab-content" id="pending-users">
+                                <!-- Pending users will be loaded here -->
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Admin Section -->
+                    <div id="admin" class="dashboard-section">
+                        <div class="section-header">
+                            <h2><i class="fas fa-cog"></i> ADMINISTRAÇÃO</h2>
+                        </div>
+                        
+                        <div class="admin-container">
+                            <div class="admin-card">
+                                <h3><i class="fas fa-chart-line"></i> Estatísticas</h3>
+                                <div class="stats">
+                                    <div class="stat-item">
+                                        <span class="stat-number" id="total-users">0</span>
+                                        <span class="stat-label">Usuários</span>
+                                    </div>
+                                    <div class="stat-item">
+                                        <span class="stat-number" id="total-docs">0</span>
+                                        <span class="stat-label">Documentações</span>
+                                    </div>
+                                    <div class="stat-item">
+                                        <span class="stat-number" id="total-missions">0</span>
+                                        <span class="stat-label">Missões</span>
+                                    </div>
+                                    <div class="stat-item">
+                                        <span class="stat-number" id="total-scps">0</span>
+                                        <span class="stat-label">SCPs</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="admin-card">
+                                <h3><i class="fas fa-shield-alt"></i> Controles</h3>
+                                <div class="admin-controls">
+                                    <button class="btn-secondary" onclick="backupSystem()">
+                                        <i class="fas fa-download"></i>
+                                        Backup do Sistema
+                                    </button>
+                                    <button class="btn-secondary" onclick="resetSystem()">
+                                        <i class="fas fa-redo"></i>
+                                        Reset do Sistema
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <script src="sistema.js"></script>
+</body>
+</html> 

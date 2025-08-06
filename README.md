@@ -1,48 +1,85 @@
 # 🌐 SCP ÁREA PT-9 - INTERNAL SECURITY ACCESS SYSTEM
 
-## 🚀 LANDING PAGE CRIADA!
+## 🚀 SISTEMA COMPLETO CRIADO!
 
-Criei uma landing page completa e elegante para o SCP Área PT-9. Agora você pode fazer upload desta pasta para o GitHub e ter um site funcional!
+Agora você tem tanto a **landing page** quanto o **sistema completo** funcionando!
 
 ## 📁 Arquivos Incluídos:
 
-- ✅ **`index.html`** - Landing page principal
+### 🌟 Landing Page:
+- ✅ **`index.html`** - Landing page principal (página de entrada)
 - ✅ **`README.md`** - Este arquivo com instruções
+
+### 🔐 Sistema Completo:
+- ✅ **`sistema.html`** - Sistema completo com login e dashboard
+- ✅ **`sistema.css`** - Estilos do sistema
+- ✅ **`sistema.js`** - Lógica do sistema
 - ✅ **`.nojekyll`** - Configuração para GitHub Pages
 - ✅ **`.github/workflows/deploy.yml`** - Workflow do GitHub Actions
 
-## 🔧 Como Fazer Upload para o GitHub:
+## 🔧 Como Usar:
 
-### Passo 1: Criar Repositório
-1. Vá para [GitHub.com](https://github.com)
-2. Clique em "New repository"
-3. Nome: `area-pt9-scp` (ou o nome que preferir)
-4. Deixe público
-5. Clique em "Create repository"
+### 1. Landing Page (index.html)
+- **Acesse:** `https://[seu-usuario].github.io/area-pt9-scp/`
+- **Funcionalidade:** Página de apresentação com design hacker
+- **Botão:** "ACESSAR SISTEMA" leva ao sistema completo
 
-### Passo 2: Fazer Upload dos Arquivos
-1. No repositório criado, clique em "uploading an existing file"
-2. Arraste TODA a pasta com os arquivos
-3. Clique em "Commit changes"
+### 2. Sistema Completo (sistema.html)
+- **Acesse:** `https://[seu-usuario].github.io/area-pt9-scp/sistema.html`
+- **Funcionalidade:** Sistema completo com login e todas as funcionalidades
 
-### Passo 3: Ativar GitHub Pages
-1. Vá em "Settings" > "Pages"
-2. Em "Source", selecione "GitHub Actions"
-3. O GitHub detectará automaticamente o workflow
+## 👑 Usuário Administrador:
 
-## 🎯 Funcionalidades da Landing Page:
+- **Email:** henriquenandrade09@gmail.com
+- **Senha:** Bb170014
+- **Nível:** Gerência 4 (God Mode)
 
-### ✅ Design Hacker/Cyberpunk
+## 🎯 Funcionalidades do Sistema Completo:
+
+### ✅ Sistema de Login
+- Login seguro com email e senha
+- Validação de usuários
+- Sistema de níveis de acesso
+- God Mode para Gerência 4
+
+### ✅ Dashboard Principal
+- Estatísticas em tempo real
+- Navegação entre seções
+- Status do sistema
+- Hora atualizada
+
+### ✅ Documentações
+- Visualizar documentações existentes
+- Sistema de níveis de acesso
+- Criado por e data de criação
+
+### ✅ Missões
+- Visualizar missões ativas
+- Status e prioridade
+- Departamento responsável
+
+### ✅ Banco de SCPs
+- Visualizar SCPs registrados
+- Níveis de contenção
+- Status ativo/inativo
+
+### ✅ Gerenciamento de Usuários
+- Usuários aprovados
+- Pendentes de aprovação
+- Níveis de acesso
+
+### ✅ Administração
+- Estatísticas do sistema
+- Backup do sistema
+- Reset do sistema
+
+## 🎨 Design e Interface:
+
+### ✅ Estética Hacker/Cyberpunk
 - Animações Matrix e scan lines
 - Cores neon (verde, azul, vermelho)
 - Fontes monoespaçadas (Orbitron, Share Tech Mono)
 - Efeitos visuais avançados
-
-### ✅ Elementos Visuais
-- Logo personalizado com escudo e pastas
-- Status bar em tempo real
-- Botão de acesso animado
-- Cards de funcionalidades
 
 ### ✅ Responsivo
 - Funciona em desktop, tablet e smartphone
@@ -51,38 +88,33 @@ Criei uma landing page completa e elegante para o SCP Área PT-9. Agora você po
 
 ### ✅ Interativo
 - Hora atualizada em tempo real
-- Efeito de digitação no título
-- Animações suaves
+- Notificações animadas
+- Transições suaves
 - Hover effects
 
-## 👑 Usuário Administrador:
+## 🔗 Links de Acesso:
 
-- **Email:** henriquenandrade09@gmail.com
-- **Senha:** Bb170014
-- **Nível:** Gerência 4 (God Mode)
+Após fazer upload para o GitHub:
 
-## 🔗 Após o Upload:
+1. **Landing Page:** `https://[seu-usuario].github.io/area-pt9-scp/`
+2. **Sistema Completo:** `https://[seu-usuario].github.io/area-pt9-scp/sistema.html`
 
-O site estará disponível em:
-- **https://[seu-usuario].github.io/area-pt9-scp/**
+## 📋 Como Fazer Upload:
 
-## 📋 Próximos Passos:
+1. **Crie um repositório** no GitHub chamado `area-pt9-scp`
+2. **Faça upload** de TODA esta pasta
+3. **Ative o GitHub Pages** em Settings > Pages
+4. **Selecione "GitHub Actions"** como source
+5. **Aguarde o deploy** automático
 
-1. **Faça upload** desta pasta para o GitHub
-2. **Ative o GitHub Pages** nas configurações
-3. **Acesse o link** gerado
-4. **Teste a landing page**
-5. **Adicione o sistema completo** depois
+## 🎮 Para Testar:
 
-## 🎮 Para o Sistema Completo:
-
-Depois que a landing page estiver funcionando, você pode adicionar:
-- Sistema de login completo
-- Dashboard administrativo
-- Sistema de missões
-- Banco de SCPs
-- Certificações
-- E todas as outras funcionalidades
+1. **Acesse a landing page** primeiro
+2. **Clique em "ACESSAR SISTEMA"**
+3. **Faça login** com:
+   - Email: henriquenandrade09@gmail.com
+   - Senha: Bb170014
+4. **Explore todas as funcionalidades**
 
 ## 🏛️ SCP Foundation - Área PT-9
 
@@ -90,4 +122,6 @@ Depois que a landing page estiver funcionando, você pode adicionar:
 
 ---
 
-**🔗 Acesse a landing page:** [https://[seu-usuario].github.io/area-pt9-scp/](https://[seu-usuario].github.io/area-pt9-scp/) 
+**🔗 Acesse agora:**
+- **Landing Page:** [https://[seu-usuario].github.io/area-pt9-scp/](https://[seu-usuario].github.io/area-pt9-scp/)
+- **Sistema Completo:** [https://[seu-usuario].github.io/area-pt9-scp/sistema.html](https://[seu-usuario].github.io/area-pt9-scp/sistema.html) 
